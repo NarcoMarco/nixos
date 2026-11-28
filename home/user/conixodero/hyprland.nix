@@ -252,7 +252,7 @@
 
       windowrule = [
  				"no_follow_mouse on, match:class ^(fusion360.exe)$"
-        "suppress_event maximize, match:class *" # You'll probably like this.
+        "suppress_event maximize, match:class .*" # You'll probably like this.
       ];
     };
   };

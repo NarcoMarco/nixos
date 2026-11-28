@@ -46,5 +46,6 @@
 		jetbrains.idea
 		gpclient
 		pkgs-unstable.catgirldownloader
+		inetutils
   ];
 }
