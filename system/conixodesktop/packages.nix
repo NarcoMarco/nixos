@@ -3,6 +3,7 @@
 {
   environment.systemPackages = with pkgs; [
     btop
+		nvtopPackages.full
 		fprintd
     git
     gnumake
@@ -44,5 +45,13 @@
 		# comfy-ui-cuda
 
 		uv
+		file
+
+		(pkgs-unstable.heroic.override {
+			extraPkgs = pkgs': with pkgs'; [
+				gamescope
+				gamemode
+			];
+		})
   ];
 }

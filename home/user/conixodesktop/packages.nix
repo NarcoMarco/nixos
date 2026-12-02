@@ -41,12 +41,15 @@
 		libreoffice
 		emacs
 		prusa-slicer
+		protonplus
 		protonup-qt
 		winetricks
 		easyeffects
 		wineWow64Packages.stable
 		vivaldi
 		pear-desktop
-		heroic
+		# heroic
+
+		sillytavern
   ];
 }
