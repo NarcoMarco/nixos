@@ -8,10 +8,15 @@
     [ (modulesPath + "/installer/scan/not-detected.nix")
     ];
 
+	boot.kernelPackages = pkgs.linuxPackages_latest;
+
   boot.initrd.availableKernelModules = [ "xhci_pci" "thunderbolt" "nvme" ];
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ "kvm-intel" ];
   boot.extraModulePackages = [ ];
+
+	powerManagement.enable = true;
+	powerManagement.powertop.enable = true;
 
   fileSystems."/" =
     { device = "/dev/disk/by-uuid/43fa182b-cd4a-4b59-896b-006dfa1a7942";

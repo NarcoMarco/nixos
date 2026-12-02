@@ -64,5 +64,18 @@
 		fprintd = {
 			enable = true; 
 		};
+
+		howdy = {
+			enable = true;
+			control = "sufficient";
+			settings = {
+				core.no_confirmation = true;
+				video.device_path = "/dev/video2";
+			};
+		};
+
+		linux-enable-ir-emitter.enable = true;
+
+		flatpak.enable = true;
   };
 }

@@ -43,5 +43,6 @@
 		gst_all_1.gst-plugins-base
 		bat
 		iptables
+		sof-firmware
   ];
 }
